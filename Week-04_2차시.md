@@ -89,8 +89,11 @@ flowchart LR
  
 ## 2-3. 좋은 파일명과 버전 관리
 
-**❓ 파일 이름 `진짜최종2`는 왜 위험할까?**
-<img width="77" height="81" alt="스크린샷 2026-10-05 202609" src="https://github.com/user-attachments/assets/ed2075c1-0737-44c6-b40e-1a002b9dec2a" />
+**❓ 파일 이름 `진짜최종2`는 왜 위험할까?**<br>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/ed2075c1-0737-44c6-b40e-1a002b9dec2a" width="500" alt="스크린샷 2026-10-05 202609"/>
+</p>
+
  
 **파일명의 네 요소**
  
