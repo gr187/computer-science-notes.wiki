@@ -143,8 +143,14 @@ flowchart LR
  
 ## 3-4. 작업 관리자로 문제 해결
  
-**❓ 앱이 멈추면 무엇부터 볼까?**
+**❓ 앱이 멈추면 무엇부터 볼까?**<br>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/d0775126-badc-4c40-a32c-aeec3b4fec13" width="700" alt="스크린샷 2026-10-05 213514">
+</p>
+
+
  
+
 **먼저 볼 네 가지 지표**
  
 | 지표 | 의심되는 상황 |
