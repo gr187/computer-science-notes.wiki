@@ -91,8 +91,10 @@ flowchart LR
 
 **❓ 파일 이름 `진짜최종2`는 왜 위험할까?**<br>
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/ed2075c1-0737-44c6-b40e-1a002b9dec2a" width="500" alt="스크린샷 2026-10-05 202609"/>
+  <img src="https://github.com/user-attachments/assets/40bfc15e-47d9-4f8a-85bf-4a3e7d568619" width="400" alt="스크린샷 2026-10-05 202755"/>
 </p>
+
+
 
  
 **파일명의 네 요소**
