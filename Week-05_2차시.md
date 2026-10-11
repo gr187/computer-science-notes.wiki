@@ -37,10 +37,10 @@ flowchart LR
  
 **사례: 커피 주문**
  
-```mermaid
-flowchart LR
-    A[메뉴 선택] --> B[수량] --> C[금액] --> D[결제] --> E[영수증]
-```
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/c762486d-c75e-4e2a-9126-27ca9f699319" width="500" alt="스크린샷 2026-10-11 235046">
+</p>
+
  
 > 금액은 메뉴와 수량이 정해져야 계산할 수 있고, 영수증은 결제가 끝나야 나온다.
  
@@ -155,12 +155,9 @@ flowchart TB
  
 **반복의 네 요소**
  
-| 요소 | 역할 |
-|---|---|
-| **초기값** | 반복을 시작하기 전에 처음 값을 설정 |
-| **반복 조건** | 반복을 계속할지 결정하는 조건 |
-| **실행 내용** | 반복할 때마다 수행할 작업 |
-| **상태 변화** | 조건이 언젠가 거짓이 되도록 값을 변화시킴 |
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/7186dede-f46d-487e-874b-9070926f4496" width="500" alt="스크린샷 2026-10-11 235116">
+</p>
  
 **오류 주의**
  
