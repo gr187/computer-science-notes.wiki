@@ -28,7 +28,12 @@ flowchart LR
 **DBMS의 역할**
  
 > **DBMS (Database Management System, 데이터베이스 관리 시스템)**: 데이터베이스를 **만들고 관리하고 제어하는 소프트웨어**
- 
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/a21925fa-5a18-43b0-bdd8-4ec6d9f5948c" width="500" alt="스크린샷 2026-10-24 201830">
+</p>
+
+
+
 | 역할 | 설명 |
 |---|---|
 | **저장** | 데이터를 체계적으로 보관 |
