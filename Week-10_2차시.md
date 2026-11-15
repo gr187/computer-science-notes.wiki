@@ -81,8 +81,19 @@
 | **출력** | **범주** (+ 각 범주의 확률) | **숫자** |
 | **예** | 정상 0.92 / 스팸 0.08 → 정상 | 집값 5.3억 |
 | **오차** | 맞았나/틀렸나 | **오차 = 실제값 − 예측값** |
- 
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/955ec53f-3711-4794-8414-47ccee0ef5b1" width="500" alt="스크린샷 2026-10-24 201830">
+</p>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/39d71d43-63dc-4833-9b40-d0e6695be17a" width="500" alt="스크린샷 2026-10-24 201830">
+</p> 
+
+
+
 > 💡 **결정 경계**: 분류 모델이 범주를 나누는 경계선. **선형**(직선)으로 나눌 수도, 복잡한 데이터는 **비선형**(곡선)으로 나눌 수도 있다.
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/f30bb47d-0dba-4150-ada9-0c6ece2b8d63" width="500" alt="스크린샷 2026-10-24 201830">
+</p>
  
 **혼동행렬 (Confusion Matrix)** — 스팸을 "양성"으로 볼 때
  
