@@ -75,14 +75,10 @@
  
 > 💡 **멀티모달 AI (Multimodal AI)**: **텍스트·이미지·음성·영상** 등 여러 종류(모달리티)의 데이터를 **함께 입력받고 이해하고 출력**하는 AI.
  
-```mermaid
-flowchart LR
-    A[텍스트] --> E["공통 벡터 공간"]
-    B[이미지] --> E
-    C[음성] --> E
-    D[영상] --> E
-    E --> F[모델] --> G["텍스트·이미지·음성·영상 출력"]
-```
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/8e48d260-1a33-4196-89d4-f05cf50f36ab" width="500" alt="스크린샷 2026-10-24 201830">
+</p>
+
  
 | 요소 | 설명 |
 |---|---|
