@@ -255,6 +255,9 @@ flowchart LR
 ```
  
 **③ 가명화 vs 익명화**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/wiki/gr187/computer-science-notes/images/week14-2-pseudonym-vs-anonym.png" width="500" alt="가명화 vs 익명화">
+</p>
  
 | 구분 | 가명화 (Pseudonymization) | 익명화 (Anonymization) |
 |---|---|---|

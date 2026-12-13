@@ -35,6 +35,9 @@ flowchart LR
 > 💡 **저작권 (Copyright)**: 소설·음악·그림·영상·프로그램 같은 **창작물을 만든 사람(저작자)** 이 그 창작물에 대해 갖는 권리. 따로 등록하지 않아도 **창작한 순간 발생**한다(한국 저작권법).
  
 **② 아이디어와 표현**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/wiki/gr187/computer-science-notes/images/week14-1-idea-vs-expression.png" width="500" alt="아이디어와 표현">
+</p>
  
 > **저작권은 '표현'만 보호하고 '아이디어'는 자유**다.
  
@@ -143,6 +146,9 @@ flowchart LR
 > 📝 **참고**: 공정 이용은 "이 조건이면 무조건 허용"이 아니라 **목적·성격, 종류, 이용한 양과 비중, 원작 시장에 미치는 영향**을 **종합해 판단**한다(저작권법 제35조의5). 헷갈리면 **허락을 받는 것이 가장 안전**하다.
  
 **④ 공개 라이선스 (CC)**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/wiki/gr187/computer-science-notes/images/week14-1-cc-license.png" width="500" alt="공개 라이선스">
+</p>
  
 > **권리자가 미리 정한 조건으로 자유 이용!** (Creative Commons)
  
